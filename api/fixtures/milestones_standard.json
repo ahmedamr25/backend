@@ -1,0 +1,162 @@
+[
+    {
+        "model": "api.standardmilestone",
+        "pk": 1,
+        "fields": {
+            "milestone_name": "Suit un objet du regard",
+            "category": "cognitive",
+            "expected_age_months": 2,
+            "description": "Suit un objet en mouvement sur un arc de 180 degrés."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 2,
+        "fields": {
+            "milestone_name": "Sourit aux parents",
+            "category": "social",
+            "expected_age_months": 2,
+            "description": "Sourire réponse (sourire social)."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 3,
+        "fields": {
+            "milestone_name": "Tient sa tête",
+            "category": "motor",
+            "expected_age_months": 3,
+            "description": "Tient sa tête droite quand il est porté."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 4,
+        "fields": {
+            "milestone_name": "Gazouille",
+            "category": "language",
+            "expected_age_months": 3,
+            "description": "Émet des sons (areuh)."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 5,
+        "fields": {
+            "milestone_name": "Attrape des objets",
+            "category": "motor",
+            "expected_age_months": 4,
+            "description": "Saisit un objet placé près de sa main."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 6,
+        "fields": {
+            "milestone_name": "Se retourne (dos au ventre)",
+            "category": "motor",
+            "expected_age_months": 5,
+            "description": "Passe de la position dorsale à la position ventrale."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 7,
+        "fields": {
+            "milestone_name": "Tient assis sans soutien",
+            "category": "motor",
+            "expected_age_months": 7,
+            "description": "Reste assis quelques instants sans appui."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 8,
+        "fields": {
+            "milestone_name": "Dit 'papa' ou 'maman' (non spécifique)",
+            "category": "language",
+            "expected_age_months": 8,
+            "description": "Babillage syllabique."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 9,
+        "fields": {
+            "milestone_name": "Marche à quatre pattes",
+            "category": "motor",
+            "expected_age_months": 9,
+            "description": "Se déplace sur les mains et les genoux."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 10,
+        "fields": {
+            "milestone_name": "Fait 'au revoir' de la main",
+            "category": "social",
+            "expected_age_months": 10,
+            "description": "Imite des gestes sociaux."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 11,
+        "fields": {
+            "milestone_name": "Se met debout avec appui",
+            "category": "motor",
+            "expected_age_months": 10,
+            "description": "Se hisse pour se mettre debout en se tenant à un meuble."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 12,
+        "fields": {
+            "milestone_name": "Marche seul",
+            "category": "motor",
+            "expected_age_months": 13,
+            "description": "Fait quelques pas sans soutien."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 13,
+        "fields": {
+            "milestone_name": "Boit au verre",
+            "category": "motor",
+            "expected_age_months": 15,
+            "description": "Peut boire dans un verre ou une tasse avec un peu d'aide."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 14,
+        "fields": {
+            "milestone_name": "Dit quelques mots",
+            "category": "language",
+            "expected_age_months": 15,
+            "description": "Utilise 3 à 5 mots autres que papa/maman."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 15,
+        "fields": {
+            "milestone_name": "Court",
+            "category": "motor",
+            "expected_age_months": 18,
+            "description": "Court, monte sur une chaise."
+        }
+    },
+    {
+        "model": "api.standardmilestone",
+        "pk": 16,
+        "fields": {
+            "milestone_name": "Associe 2 mots",
+            "category": "language",
+            "expected_age_months": 24,
+            "description": "Fait des phrases de 2 mots ('bébé dodo')."
+        }
+    }
+]

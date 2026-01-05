@@ -1,0 +1,101 @@
+[
+    {
+        "model": "api.vaccineschedule",
+        "pk": 1,
+        "fields": {
+            "vaccine_name": "BCG",
+            "recommended_age_months": 0,
+            "description": "Tuberculose - Dès la naissance"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 2,
+        "fields": {
+            "vaccine_name": "Hépatite B (1ère dose)",
+            "recommended_age_months": 2,
+            "description": "Obligatoire"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 3,
+        "fields": {
+            "vaccine_name": "DTPCa-Hib-HepB (1ère dose)",
+            "recommended_age_months": 2,
+            "description": "Diphtérie, Tétanos, Poliomyélite, Coqueluche, Haemophilus influenzae b, Hépatite B"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 4,
+        "fields": {
+            "vaccine_name": "Pneumocoque (1ère dose)",
+            "recommended_age_months": 2,
+            "description": "Obligatoire"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 5,
+        "fields": {
+            "vaccine_name": "DTPCa-Hib-HepB (2ème dose)",
+            "recommended_age_months": 4,
+            "description": "Rappel"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 6,
+        "fields": {
+            "vaccine_name": "Pneumocoque (2ème dose)",
+            "recommended_age_months": 4,
+            "description": "Rappel"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 7,
+        "fields": {
+            "vaccine_name": "DTPCa-Hib-HepB (3ème dose)",
+            "recommended_age_months": 11,
+            "description": "Rappel"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 8,
+        "fields": {
+            "vaccine_name": "Pneumocoque (3ème dose)",
+            "recommended_age_months": 11,
+            "description": "Rappel"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 9,
+        "fields": {
+            "vaccine_name": "ROR (1ère dose)",
+            "recommended_age_months": 12,
+            "description": "Rougeole, Oreillons, Rubéole"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 10,
+        "fields": {
+            "vaccine_name": "Méningocoque C (1ère dose)",
+            "recommended_age_months": 12,
+            "description": "Obligatoire"
+        }
+    },
+    {
+        "model": "api.vaccineschedule",
+        "pk": 11,
+        "fields": {
+            "vaccine_name": "ROR (2ème dose)",
+            "recommended_age_months": 16,
+            "description": "Rappel"
+        }
+    }
+]

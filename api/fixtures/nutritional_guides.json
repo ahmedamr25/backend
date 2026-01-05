@@ -1,0 +1,67 @@
+[
+    {
+        "model": "api.nutritionalguide",
+        "pk": 1,
+        "fields": {
+            "age_month_start": 0,
+            "age_month_end": 4,
+            "food_category": "Lait",
+            "food_name": "Lait maternel",
+            "description": "Alimentation idéale.",
+            "recommended": true,
+            "preparation_tips": "À la demande."
+        }
+    },
+    {
+        "model": "api.nutritionalguide",
+        "pk": 2,
+        "fields": {
+            "age_month_start": 0,
+            "age_month_end": 4,
+            "food_category": "Lait",
+            "food_name": "Lait 1er âge",
+            "description": "Si l'allaitement n'est pas possible.",
+            "recommended": true,
+            "preparation_tips": "Respecter les doses (1 dose pour 30ml d'eau)."
+        }
+    },
+    {
+        "model": "api.nutritionalguide",
+        "pk": 3,
+        "fields": {
+            "age_month_start": 4,
+            "age_month_end": 6,
+            "food_category": "Légumes",
+            "food_name": "Carotte",
+            "description": "Introduction à la diversification.",
+            "recommended": true,
+            "preparation_tips": "Cuite à la vapeur et mixée très lisse."
+        }
+    },
+    {
+        "model": "api.nutritionalguide",
+        "pk": 4,
+        "fields": {
+            "age_month_start": 4,
+            "age_month_end": 6,
+            "food_category": "Légumes",
+            "food_name": "Courgette",
+            "description": "Douce et digeste.",
+            "recommended": true,
+            "preparation_tips": "Sans peau ni pépins, mixée."
+        }
+    },
+    {
+        "model": "api.nutritionalguide",
+        "pk": 5,
+        "fields": {
+            "age_month_start": 0,
+            "age_month_end": 6,
+            "food_category": "Boisson",
+            "food_name": "Sodas et jus sucrés",
+            "description": "Trop de sucre.",
+            "recommended": false,
+            "preparation_tips": ""
+        }
+    }
+]
